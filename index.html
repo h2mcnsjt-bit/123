@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <title>補助金・助成金 申請サポート｜3D無料診断</title>
+  <meta name="description" content="最短60秒。選ぶだけの無料診断で、使える補助金・助成金候補と次の一手を提示します。" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <canvas id="bg3d"></canvas>
+  <div class="grain"></div>
+
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div style="font-size:14px; line-height:1;">補助金・助成金コンシェルジュ</div>
+          <div style="font-size:11px; color:var(--muted2); font-weight:900; margin-top:2px;">Playful 3D × 超実務</div>
+        </div>
+      </div>
+      <div class="navLinks">
+        <a href="index.html#how">流れ</a>
+        <a href="diagnosis.html" class="btn ghost">無料診断</a>
+        <a href="result.html" class="btn">結果</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="panel heroLeft">
+        <div class="kicker">
+          <span class="pill">無料</span>
+          <span>選ぶだけ診断 → 使える制度候補 → 申請設計まで</span>
+        </div>
+
+        <h1>補助金・助成金は、<br/>取りにいくゲームにできる。</h1>
+
+        <p class="sub">
+          最短60秒の診断で、あなたの事業に合う補助金・助成金候補を可視化。<br/>
+          そのまま『申請に通る形』へ落とし込むサポートまで繋げます。
+        </p>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn primary" href="diagnosis.html">無料で診断する（60秒）<span class="pill">START</span></a>
+          <a class="btn" href="#contact">無料相談の予約</a>
+        </div>
+
+        <div class="badges">
+          <div class="badge">対象制度の整理</div>
+          <div class="badge">事業計画の型</div>
+          <div class="badge">加点・要件チェック</div>
+          <div class="badge">提出書類の地雷回避</div>
+        </div>
+
+        <div class="sub" style="font-size:12px; color:var(--muted2); margin-top:12px;">
+          ※診断結果は制度の要件・公募状況により変動します。最終確認は必ず公式サイト・公募要領で行います。
+        </div>
+      </div>
+
+      <div class="panel heroRight">
+        <div class="card">
+          <h3>センセーショナルな入口</h3>
+          <p>補助金は難しそうに見えるほど、申請者が減ります。入口はプレイアフルに。中身はガチで。</p>
+        </div>
+        <div class="card">
+          <h3>あなたに返すもの</h3>
+          <p>候補制度＋理由＋次の一手。希望者には、申請用の骨格（計画テンプレ）まで整えます。</p>
+        </div>
+        <div class="line"></div>
+        <div class="card">
+          <h3>よくある不安</h3>
+          <p>『うちが対象か分からない』『書類が苦手』『採択されやすい形が分からない』 → 診断から逆算します。</p>
+        </div>
+      </div>
+    </div>
+
+    <section id="how" class="grid3">
+      <div class="feature">
+        <strong>1. 無料診断（選ぶだけ）</strong>
+        <span>業種・投資内容・規模感を入力。対象の方向性を一気に絞ります。</span>
+      </div>
+      <div class="feature">
+        <strong>2. 候補制度と理由を提示</strong>
+        <span>『なぜ当てはまるか』まで可視化。迷いを削ります。</span>
+      </div>
+      <div class="feature">
+        <strong>3. 申請設計（必要なら伴走）</strong>
+        <span>事業計画・要件・加点・見積の組み方まで、通る型に寄せます。</span>
+      </div>
+    </section>
+
+    <section id="contact" class="panel diagWrap">
+      <div class="card" style="margin:0;">
+        <div style="display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; align-items:center;">
+          <div>
+            <div class="resultTitle" style="margin-top:0;">無料相談（予約導線は差し替えOK）</div>
+            <p class="resultDesc">ここを Calendly / Googleフォーム / LINE公式 に接続してください。</p>
+          </div>
+          <a class="btn primary" href="#" onclick="alert('ここに予約URLを差し込んでください'); return false;">予約する</a>
+        </div>
+        <div class="line"></div>
+        <p class="tiny">
+          実装メモ：このサイトは静的（HTML/CSS/JS）です。フォーム送信や予約は外部サービス連携が最短です。
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div style="opacity:.9; font-weight:900; color:var(--muted); margin-bottom:8px;">運営上の注意</div>
+    <div>
+      ・本ページの診断は一般的な候補提示です。制度の採択や交付を保証するものではありません。<br/>
+      ・制度の最新情報は必ず公式サイト・公募要領をご確認ください。<br/>
+      ・個別要件（従業員数・資本金・加点・見積・実施場所など）は案件ごとに精査が必要です。
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script type="module">
+    import { init3D, resetAll } from "./assets/app.js";
+    init3D("bg3d");
+    // landing visits should not erase answers automatically; keep them.
+    // You can uncomment to always reset on index load:
+    // resetAll();
+  </script>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+</body>
+</html>
